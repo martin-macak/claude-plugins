@@ -1,0 +1,17 @@
+{
+  "name": "claude-plugins",
+  "owner": {
+    "name": "Martin Macak"
+  },
+  "metadata": {
+    "description": "Custom Claude Code plugins marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "bughunt-with-jira",
+      "source": "./plugins/bughunt-with-jira",
+      "description": "Hunt bugs systematically using Jira integration - search, triage, analyze, and resolve issues"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "bughunt-with-jira",
+  "description": "Hunt bugs systematically using Jira integration - search, triage, analyze, and resolve issues",
+  "version": "1.0.0",
+  "author": {
+    "name": "Martin Macak"
+  }
+}
